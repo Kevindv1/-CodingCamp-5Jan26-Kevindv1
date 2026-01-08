@@ -1,0 +1,131 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #111a2e, #050b1c);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #e5e7eb;
+}
+
+.wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  background: #2a3142;
+  width: 600px;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.input-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.input-group input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #111827;
+  color: #fff;
+}
+
+.input-group button {
+  width: 45px;
+  border: none;
+  border-radius: 8px;
+  background: #7c83ff;
+  color: #000;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.actions select,
+.actions button {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.actions select {
+  background: #111827;
+  color: #fff;
+}
+
+.actions button {
+  background: #7c83ff;
+  color: #000;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #111827;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 12px;
+  text-align: center;
+}
+
+th {
+  background: #0f172a;
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+td {
+  border-bottom: 1px solid #1f2937;
+}
+
+.empty {
+  color: #9ca3af;
+}
+
+.status {
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.completed {
+  background: #22c55e;
+  color: #000;
+}
+
+.uncompleted {
+  background: #ef4444;
+  color: #000;
+}
+
+.action-btn {
+  cursor: pointer;
+  color: #f87171;
+}
